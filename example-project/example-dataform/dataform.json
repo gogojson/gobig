@@ -1,0 +1,9 @@
+{
+  "warehouse": "bigquery",
+  "defaultSchema": "",
+  "defaultDatabase": "my-test-project",
+  "assertionSchema": "",
+  "defaultLocation": "US",
+  "vars": {},
+  "dependencies": null
+}

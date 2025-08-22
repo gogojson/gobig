@@ -1,0 +1,19 @@
+editor:
+    command: ""
+    args: []
+    waitForExit: false
+    syntaxCheck: true
+    autoComplete: true
+    defaultMode: auto
+execution:
+    defaultConcurrency: 5
+    timeoutSeconds: 1800
+    retryAttempts: 3
+    dryRunDefault: false
+    progressDisplay: detailed
+bigquery:
+    project: my-test-project
+    location: US
+    dataset: ""
+    maxRetries: 3
+    timeout: 300

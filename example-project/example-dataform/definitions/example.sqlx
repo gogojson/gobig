@@ -1,0 +1,5 @@
+config { type: "table" }
+
+SELECT 
+  1 as id,
+  'Hello, Dataform!' as message
