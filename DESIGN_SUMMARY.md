@@ -76,11 +76,11 @@ A comprehensive CLI tool for editing and executing BigQuery Dataform files in Go
 
 #### Week 1-2: Project Setup & CLI Framework
 
-- [ ] Initialize Go project with module structure
-- [ ] Implement Cobra-based CLI framework with global flags
-- [ ] Set up configuration management with Viper
-- [ ] Create basic project discovery and validation
-- [ ] Implement foundational error handling
+- [x] Initialize Go project with module structure
+- [x] Implement Cobra-based CLI framework with global flags
+- [x] Set up configuration management with Viper
+- [x] Create basic project discovery and validation
+- [x] Implement foundational error handling
 
 #### Week 3-4: Configuration System
 

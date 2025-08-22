@@ -48,6 +48,7 @@ It provides editing capabilities, compilation, execution, and project management
 	cmd.AddCommand(
 		newInitCmd(ctx, log),
 		newValidateCmd(ctx, log),
+		newStatusCmd(ctx, log),
 		newEditCmd(ctx, log),
 		newCompileCmd(ctx, log),
 		newRunCmd(ctx, log),
