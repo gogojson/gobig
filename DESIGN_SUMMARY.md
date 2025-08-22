@@ -324,4 +324,3 @@ dataform-cli profiles list|create|switch      # Manage profiles
 ---
 
 *This design provides a comprehensive foundation for building a production-ready CLI tool that significantly enhances the BigQuery Dataform development experience.*
-

@@ -1,6 +1,0 @@
-config { type: "assertion" }
-
-SELECT user_id
-FROM ${ref('staging_users')}
-GROUP BY email
-HAVING COUNT(*) > 1

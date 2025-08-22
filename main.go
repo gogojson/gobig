@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/jay/dataform-cli/cmd"
+	"github.com/jay/dataform-cli/api/tooling/handlers"
 	"github.com/jay/dataform-cli/foundation/logger"
 )
 
@@ -16,7 +16,7 @@ func main() {
 
 	ctx := context.Background()
 
-	if err := cmd.Execute(ctx, build, log); err != nil {
+	if err := handlers.Execute(ctx, build, log); err != nil {
 		log.Error(ctx, "startup", "err", err)
 		fmt.Fprintf(os.Stderr, "Error: %v\n", err)
 		os.Exit(1)
